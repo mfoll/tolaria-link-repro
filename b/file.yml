@@ -1,0 +1,3 @@
+folder: b
+name: file.yml
+expected_when_clicked_from_b: true
